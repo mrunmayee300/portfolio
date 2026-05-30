@@ -1,0 +1,269 @@
+================================================================================
+FILE: 001Mrunmayee_dataAnalyst.pdf
+================================================================================
+--- Page 1 ---
+Mrunmayee Sangode 
+ 8237786099 | mrunmayeesangode@gmail.com | LinkedIn | GitHub 
+ 
+EDUCATION 
+Indian Institute of Information Technology, Nagpur  
+Bachelor of Technology, Electronics and Communication Engineering 2023-2027 
+EXPERIENCE  
+Amazon MLSS 2025  Remote 
+Machine Learning Trainee, Amazon ML Summer School 2025 July 2025  
+● Selected for Amazon’s competitive ML Summer School focused on ML, NLP, Deep Learning, and Generative AI  
+● Gained hands-on exposure to Transformers, LLMs, CNNs, recommendation systems, and model optimization. 
+PROJECTS 
+E-Commerce Customer Segmentation & Retention Analytics| GitHub   
+Python, SQL, Pandas, Scikit-learn, Power BI, Tableau  
+● Processed and analyzed 100K+ e-commerce transactions using SQL, RFM scoring, and Python-based EDA to identify 
+high-value, churn-risk, and dormant customer segments across multiple purchase cohorts.  
+● Developed a KMeans clustering pipeline to classify customers into 5 behavioral personas, enabling targeted 
+retention strategies projected to improve repeat purchase retention by 15%.  
+● Built an interactive Power BI dashboard visualizing customer lifetime value (CLV), cohort retention, average order 
+value (AOV), and segment-wise revenue contribution, reducing manual reporting effort by 70%. 
+Marketing Funnel Drop-off & A/B Test Analytics Platform| GitHub   
+SciPy, Statsmodels, Excel, Power BI  
+● Analyzed a 6-stage customer conversion funnel across paid, organic, and social channels using SQL CTEs and funnel 
+analytics, identifying cart abandonment as the highest drop-off point with a 68% exit rate.  
+● Designed and evaluated an A/B testing framework using chi-square statistical testing in Python, improving 
+simulated checkout conversion rates by 11% with statistically significant outcomes.  
+● Automated KPI reporting dashboards for conversion rate, CTR, CAC, and ROAS metrics using SQL pipelines and 
+Power BI, reducing weekly analytics reporting time from 6 hours to under 1 hour. 
+Dynamic Pricing & Discount Impact Analysis System | GitHub  
+Regression Modeling, Excel, Tableau  
+● Built a multivariate pricing analytics model using 15K+ retail product records to evaluate the impact of discounts, 
+seasonality, and category trends on revenue and customer demand across 5 product categories.  
+● Applied regression analysis and elasticity modeling in Python to identify pricing thresholds where discounts above 
+20% produced diminishing returns, supporting margin protection strategies projected to preserve 8% profitability.  
+● Developed executive-level Tableau and Excel dashboards visualizing pricing KPIs, inventory turnover, category-wise 
+sales trends, and promotional performance, accelerating pricing decision-making workflows by 40%. 
+ACHIEVEMENTS 
+● Achieved 2nd place among 50+ teams at IIIT Ideathon for developing an Indian Sign Language (ISL) Translator  
+● Selected for Amazon ML Summer School 2025; worked on core AI/ML topics including supervised & unsupervised 
+learning, neural networks, optimization, and model evaluation and applied AI 
+● Secured Second Runner-Up at the Claude Solve-A-Thon for building an AI Medical Diagnosis Assistant ClinIQ AI using 
+RAG and NLP for symptom analysis and diagnostic support. 
+SKILLS 
+Languages & Analytics: Python, SQL, Excel 
+Data Analytics: EDA, Statistical Analysis, A/B Testing, Customer Segmentation, RFM Analysis, Funnel Analysis, Cohort 
+Analysis, Churn Analysis, Pricing & Marketing Analytics 
+BI & Visualization: Power BI, Tableau, Dashboard Development, KPI Reporting, Data Visualization 
+Database & Querying: SQL Joins, CTEs, Window Functions, ETL, Data Cleaning 
+Core Skills: Analytical Thinking, Stakeholder Communication, Data Storytelling, Business Insights 
+
+================================================================================
+FILE: AI.pdf
+================================================================================
+--- Page 1 ---
+Mrunmayee Sangode 
+ ✉︎ mrunmayeesangode@gmail.com |   8237786099 |   LinkedIn |  GitHub | Leetcode | Codechef 
+EDUCATION 
+Indian Institute of Information Technology, Nagpur    
+B.Tech in Electronics and Communication Engineering 2023-2027 
+SKILLS 
+Python, TypeScript, LLMs, GenAI, RAG, OpenAI API, LangChain, Embeddings, Vector DB (Pinecone), Semantic Search, 
+FastAPI, Pydantic, PostgreSQL, Redis, MongoDB, Docker, Computer Vision, Diffusion Models, Vision-Language Models 
+PROJECTS 
+CodeSage AI: Repository Intelligence Platform | GitHub | Demo 
+React, Node.js, Express.js, MongoDB, OpenAI, GitHub API  
+● Developed an AI-powered repository intelligence platform that generates code explanations, architecture 
+summaries, and contextual developer assistance using LLMs and GitHub repositories.  
+● Built a RAG pipeline with code chunking, embeddings, Pinecone vector database, semantic search, and LLM-
+powered querying to accelerate understanding of large codebases. 
+Voyager: AI-Powered International Travel Planner | GitHub | Demo 
+Next.js, TypeScript, Express.js, PostgreSQL, Prisma, Redis, OpenAI  
+● Built an LLM-powered travel assistant that generates personalized itineraries, visa guidance, travel requirements, 
+and cost estimates across destinations.  
+● Developed scalable backend services with PostgreSQL, Redis, and OpenAI APIs to deliver context-aware 
+recommendations and low-latency user experiences. 
+ArtMorph AI | AI Image Generation and Style Conversion System | GitHub | Demo  
+Python, FastAPI, React, TypeScript, Computer Vision, REST APIs, Diffusion Models  
+● Built a multimodal Generative AI platform that transforms user images into diverse artistic styles using diffusion and 
+vision-language models.  
+● Engineered an end-to-end AI pipeline integrating prompt engineering, model inference, and image processing to 
+deliver high-quality real-time image generation. 
+Atlas Ops | AI Operations & Agent Workflow Platform | GitHub  
+Python, FastAPI, TypeScript, OpenAI, RAG, Redis, PostgreSQL  
+● Built an AI operations platform leveraging LLMs, RAG, and agent workflows to automate multi-step task execution 
+and contextual decision-making.  
+● Engineered retrieval pipelines with chunking, embeddings, semantic search, and OpenAI-powered function calling to 
+enable scalable workflow automation. 
+LoRA Paper Reproduction | Parameter-Efficient LLM Fine-Tuning | GitHub  
+Python, FastAPI, TypeScript, OpenAI, RAG, Redis, PostgreSQL  
+● Reproduced the LoRA (Low-Rank Adaptation) research paper and implemented parameter-efficient fine-tuning 
+workflows for transformer-based language models using PyTorch and Hugging Face.  
+● Evaluated training efficiency, parameter reduction, and model performance across fine-tuning configurations, 
+demonstrating scalable adaptation of large language models with minimal trainable parameters. 
+EXPERIENCE  
+Amazon MLSS 2025  Remote 
+Machine Learning Trainee, Amazon ML Summer School 2025 July 2025 – September 2025 
+● Selected for Amazon’s competitive ML Summer School focused on ML, NLP, Deep Learning, and Gen AI, RLHF   
+● Gained hands-on exposure to Transformers, LLMs, CNNs, recommendation systems, and model optimization. 
+Indian Institute of Information Technology, Nagpur  Nagpur 
+Research Intern, AeroAgro Project  Dec 2025 – March 2026  
+● Analyzed and compared multiple deep learning models for crop disease classification on crop images using PyTorch  
+● Evaluated various model performance using accuracy, precision, recall, F1-score, and confusion matrix metrics 
+ACHIEVEMENTS  
+● Achieved 2nd position among 50+ teams at IIIT Ideathon for developing an Indian Sign Language (ISL) Translator  
+● DSA: Solved 300+ questions across multiple coding platforms; Knight on Leetcode, 3-star on Codechef 
+
+
+================================================================================
+FILE: Profile (1).pdf
+================================================================================
+--- Page 1 ---
+   
+Contact
+7972312159 (Work)
+mrunusangode@gmail.com
+www.linkedin.com/in/
+mrunmayeesangode (LinkedIn)
+Top Skills
+Prometheus.io
+Docker
+Apache Kafka
+Mrunmayee Sangode
+Generative AI & Agent Engineer | LLMs · RAG · Agentic Workflows
+· LangChain | Building production AI systems | Amazon MLSS ’25 |
+IIIT Nagpur | Open to AI Intern Roles
+Nagpur, Maharashtra, India
+Summary
+I build full stack apps where AI does the heavy lifting.LLMs,
+RAG pipelines, agentic workflows — on top of a solid Next.js +
+FastAPI + PostgreSQL foundation. I care about speed, clean
+architecture, and products that hold up outside a demo environment.
+I build AI systems that go beyond demos — RAG pipelines,
+agentic workflows, and production-grade LLM applications that
+hold up outside a controlled environment.I'm a 3rd-year ECE
+student at IIIT Nagpur (graduating 2027), selected for Amazon's
+competitive ML Summer School 2025 — gaining hands-on
+exposure to Transformers, LLMs, deep learning, NLP, RLHF,
+and recommendation systems at scale.━━ WHAT I BUILD ━━ AI
+Agents &amp; Agentic WorkflowsMulti-step agent orchestration,
+function calling, tool use, and contextual decision-making — Atlas
+Ops is an AI operations platform that autonomously executes
+complex workflows using LLMs, RAG, and agent loops. RAG
+&amp; Semantic Search SystemsEnd-to-end retrieval pipelines:
+chunking strategies, text embeddings, Pinecone vector DB,
+semantic search, and OpenAI-powered querying — CodeSage AI
+enables LLM-powered exploration of large multi-file codebases.
+Generative AI &amp; Multimodal SystemsDiffusion models, vision-
+language models (VLMs), prompt engineering, and real-time image
+generation pipelines — ArtMorph AI transforms images into 10+
+artistic styles with sub-second inference. LLM Fine-Tuning &amp;
+ResearchReproduced the LoRA research paper from scratch —
+implemented PEFT workflows on transformer-based LLMs using
+PyTorch and Hugging Face, achieving comparable results with 10x
+fewer trainable parameters.━━ TECHNICAL STACK ━━AI/ML: LLMs ·
+RAG · LangChain · Embeddings · Pinecone · OpenAI API · PyTorch ·
+Hugging Face · Diffusion Models · NLP · RLHF · Prompt Engineering
+· Function Calling · TransformersBackend: Python · FastAPI · Go ·
+Node.js · TypeScript · REST APIs · gRPC · Microservices · Event-
+Driven ArchitectureData &amp; Infra: PostgreSQL · MongoDB
+  Page 1 of 3
+--- Page 2 ---
+   
+· Redis · Apache Kafka · Docker · KubernetesObservability:
+Prometheus · Grafana · OpenTelemetry · Distributed TracingDSA:
+LeetCode Knight | 300+ problems solved across platforms━━
+OPEN TO ━━AI Developer · Generative AI Engineer · AI Agent
+Engineer · Applied AI Engineer · Software Engineer internships
+for 2025–2026. mrunmayeesangode@gmail.comGitHub:
+github.com/mrunmayee300X: @mrunmayee300Reach me:
+mrunmayeesangode@gmail.comX: @mrunmayee300GitHub: https://
+github.com/mrunmayee300
+Experience
+Indian Institute of Information Technology Nagpur
+Research Intern
+November 2025 - April 2026 (6 months)
+Nagpur
+I focused on deep learning research for agricultural AI, specifically in crop
+disease classification.  
+• Benchmarked multiple architectures, including custom CNNs, to evaluate
+their performance on crop image datasets.  
+• Developed end-to-end evaluation pipelines that measured accuracy,
+precision, and recall, guiding model selection for deployment.  
+• Analyzed model trade-offs to identify optimal architectures for real-world
+agricultural applications.
+Amazon ML Summer School
+Machine Learning Trainee
+July 2025 - September 2025 (3 months)
+Selected among a competitive nationwide cohort for Amazon ML Summer
+School 2025 — one of India's most sought-after applied ML programs for
+students.
+• Covered Transformer architectures, large language models (LLMs), NLP,
+reinforcement learning from human feedback (RLHF), and deep learning at
+scale across structured modules led by Amazon scientists.
+• Applied learning across CNN-based vision models, collaborative filtering
+for recommendation systems, and LLM evaluation techniques — reinforcing
+production ML engineering principles used at scale.
+• Gained hands-on exposure to model optimization, efficient training strategies,
+and generative AI system design patterns aligned with industry practices.
+  Page 2 of 3
+--- Page 3 ---
+   
+Education
+Indian Institute of Information Technology Nagpur
+Bachelor of Technology - BTech, Electronics and Communications
+Engineering · (August 2023 - August 2027)
+  Page 3 of 3
+
+================================================================================
+FILE: SDE.pdf
+================================================================================
+--- Page 1 ---
+Mrunmayee Sangode 
+ ✉︎ mrunmayeesangode@gmail.com |   8237786099 |   LinkedIn |  GitHub | Leetcode | Codechef 
+ 
+EDUCATION 
+Indian Institute of Information Technology, Nagpur    
+B.Tech in Electronics and Communication Engineering 2023-2027 
+SKILLS 
+Languages: Go, Python, C++, SQL, TypeScript 
+Backend & APIs: FastAPI, REST APIs, gRPC, Microservices, Event-Driven Architecture, OpenAI 
+Distributed Systems: Apache Kafka, Redis, Asynchronous Processing, Fault Tolerance, Distributed Systems 
+Databases & Infrastructure: PostgreSQL, Redis, Docker, Kubernetes  
+Observability & Reliability: Prometheus, Grafana, OpenTelemetry, Distributed Tracing, System Monitoring 
+PROJECTS 
+UPI Transaction Intelligence & Failure Recovery Platform | GitHub   
+Go, Kafka, Redis, PostgreSQL, Kubernetes, Prometheus, Grafana  
+● Built a distributed UPI transaction simulation platform using 10+ Kafka-driven microservices for payment ingestion, 
+routing, retries, and reconciliation workflows.  
+● Implemented Redis-backed idempotency, DLQs, and exponential retry mechanisms, eliminating duplicate 
+processing and improving transaction recovery reliability.  
+● Developed end-to-end observability with Prometheus, Grafana, and OpenTelemetry, enabling real-time monitoring, 
+distributed tracing, and rapid failure diagnosis. 
+Voyager: AI-Powered International Travel Planner | GitHub  
+Next.js, TypeScript, Express.js, PostgreSQL, Prisma, Redis, OpenAI  
+● Built an AI-powered travel planning platform that generates visa guidance, itineraries, cost estimates, and travel 
+document requirements across multiple destinations.  
+● Designed a scalable backend using PostgreSQL, Prisma, and Redis caching, reducing repeated query latency and 
+improving API responsiveness.  
+● Integrated LLM-powered recommendation workflows to deliver personalized travel insights through a 
+conversational interfaceses. 
+CodeSage AI: Repository Intelligence Platform | GitHub  
+React, Node.js, Express.js, MongoDB, OpenAI, GitHub API  
+● Developed an AI-powered repository analysis platform that generates code explanations, architecture summaries, 
+and contextual debugging assistance from GitHub repositories.  
+● Built a repository ingestion and code-processing pipeline supporting analysis of large multi-file codebases through 
+intelligent code chunking and retrieval.  
+● Implemented conversational code exploration and repository-wide search, accelerating developer onboarding and 
+understanding of unfamiliar projects. 
+EXPERIENCE  
+Amazon MLSS 2025  Remote 
+Machine Learning Trainee, Amazon ML Summer School 2025 July 2025 – September 2025 
+● Selected for Amazon’s competitive ML Summer School focused on ML, NLP, Deep Learning, and Gen AI, RLHF   
+● Gained hands-on exposure to Transformers, LLMs, CNNs, recommendation systems, and model optimization. 
+Indian Institute of Information Technology, Nagpur  Nagpur 
+Research Intern, AeroAgro Project  Dec 2025 – March 2026  
+● Analyzed and compared multiple deep learning models for crop disease classification on crop images using PyTorch  
+● Evaluated various model performance using accuracy, precision, recall, F1-score, and confusion matrix metrics 
+ACHIEVEMENTS & LEADERSHIP 
+● Achieved 2nd position among 50+ teams at IIIT Ideathon for developing an Indian Sign Language (ISL) Translator  
+● Design Lead, E-Summit 2025: Led cross-functional teams to deliver technical and creative outputs.  
+● Outreach Team Member, Placement Cell: Coordinated communication between administration and recruiters 
+● DSA: Solved 300+ questions across multiple coding platforms; Knight on Leetcode, 2-star on Codechef 
+●  
+
+
