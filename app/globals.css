@@ -1,26 +1,171 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+:root,
+[data-theme="day"] {
+  --cream-50: #fffdf7;
+  --cream-100: #faf6e8;
+  --cream-200: #f3ebd4;
+  --earth-200: #e8dcc8;
+  --earth-300: #d4c4a8;
+  --earth-400: #b8a078;
+  --earth-500: #8b7355;
+  --earth-600: #6b5740;
+  --earth-700: #4a3f32;
+  --earth-800: #3d342a;
+  --earth-900: #2c261f;
+  --moss-50: #f0f7f0;
+  --moss-100: #dceadc;
+  --moss-200: #b8d4b8;
+  --moss-300: #8fbc8f;
+  --moss-400: #6b9b6b;
+  --moss-500: #4a7c59;
+  --moss-600: #3d6b4a;
+  --moss-700: #2f5539;
+  --moss-800: #234429;
+  --sun-100: #fff8e1;
+  --sun-300: #ffe082;
+  --sun-400: #ffd54f;
+  --sun-500: #ffc107;
+  --sky-100: #e3f2fd;
+  --sky-400: #64b5f6;
+  --background: var(--cream-200);
+  --foreground: var(--earth-900);
+}
+
+[data-theme="dusk"] {
+  --cream-50: #f5f0e6;
+  --cream-100: #ebe3d4;
+  --cream-200: #ddd2bc;
+  --earth-900: #1f1a14;
+  --moss-500: #5a8f68;
+  --background: #c9b99a;
+  --foreground: #1f1a14;
 }
 
 @theme inline {
+  --color-cream-50: var(--cream-50);
+  --color-cream-100: var(--cream-100);
+  --color-cream-200: var(--cream-200);
+  --color-earth-200: var(--earth-200);
+  --color-earth-300: var(--earth-300);
+  --color-earth-400: var(--earth-400);
+  --color-earth-500: var(--earth-500);
+  --color-earth-600: var(--earth-600);
+  --color-earth-700: var(--earth-700);
+  --color-earth-800: var(--earth-800);
+  --color-earth-900: var(--earth-900);
+  --color-moss-50: var(--moss-50);
+  --color-moss-100: var(--moss-100);
+  --color-moss-200: var(--moss-200);
+  --color-moss-300: var(--moss-300);
+  --color-moss-400: var(--moss-400);
+  --color-moss-500: var(--moss-500);
+  --color-moss-600: var(--moss-600);
+  --color-moss-700: var(--moss-700);
+  --color-moss-800: var(--moss-800);
+  --color-sun-100: var(--sun-100);
+  --color-sun-300: var(--sun-300);
+  --color-sun-400: var(--sun-400);
+  --color-sun-500: var(--sun-500);
+  --color-sky-100: var(--sky-100);
+  --color-sky-400: var(--sky-400);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-display), ui-rounded, system-ui, sans-serif;
+  --font-body: var(--font-body), system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-display), ui-rounded, system-ui, sans-serif;
+}
+
+.font-body {
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.bg-sky-gradient {
+  background: linear-gradient(
+    180deg,
+    #b8d4e8 0%,
+    #d4e8f0 35%,
+    transparent 70%
+  );
+}
+
+[data-theme="dusk"] .bg-sky-gradient {
+  background: linear-gradient(180deg, #9bb4c9 0%, #c4b59a 50%, transparent 80%);
+}
+
+.bg-forest-gradient {
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(74, 124, 89, 0.08) 50%,
+    rgba(61, 107, 74, 0.12) 100%
+  );
+}
+
+.bg-lake-gradient {
+  background: linear-gradient(
+    180deg,
+    rgba(100, 181, 246, 0.1) 0%,
+    rgba(74, 124, 89, 0.05) 100%
+  );
+}
+
+.bg-mountain-gradient {
+  background: linear-gradient(
+    0deg,
+    rgba(139, 115, 85, 0.15) 0%,
+    transparent 100%
+  );
+}
+
+.grass-sway span {
+  animation: sway 2.5s ease-in-out infinite;
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+
+.border-3 {
+  border-width: 3px;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
 }
